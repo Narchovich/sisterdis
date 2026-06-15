@@ -41,8 +41,8 @@
 
             </a>
 
-            <a href="tickets.php"
-                class="menu-item <?= basename($_SERVER['PHP_SELF']) == 'tickets.php' ? 'active' : '' ?>">
+            <a href="ticket-distribution.php"
+                class="menu-item <?= basename($_SERVER['PHP_SELF']) == 'ticket-distribution.php' ? 'active' : '' ?>">
 
                 <i class="fas fa-ticket-alt"></i>
 
