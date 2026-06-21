@@ -106,8 +106,8 @@ $current_page = basename($_SERVER['PHP_SELF']);
             Cara Beli
         </a>
 
-        <a href="konfirmasi.php"
-        class="<?= ($current_page == 'confirm.php') ? 'active' : ''; ?>">
+        <a href="upload-payment.php"
+        class="<?= ($current_page == 'upload-payment.php') ? 'active' : ''; ?>">
             konfirmasi
         </a>
 
